@@ -1,0 +1,7 @@
+---
+title: hello
+---
+(require '[trngl.mod :as mod])
+
+(mod/command {:title "Say hello" :menu "View"
+              :run (fn [{:keys [title]}] [[:message (str "Hello from " title)]])})

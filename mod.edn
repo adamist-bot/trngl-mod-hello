@@ -1,0 +1,5 @@
+{:api 1
+ :id :hello
+ :name "Hello"
+ :version "1.0.0"
+ :entry "hello.trngl"}
