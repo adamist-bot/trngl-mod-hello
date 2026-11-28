@@ -1,5 +1,5 @@
 {:api 1
  :id :hello
  :name "Hello"
- :version "1.0.0"
+ :version "1.1.0"
  :entry "hello.trngl"}
